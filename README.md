@@ -11,7 +11,7 @@
   - Overhauled the architecture and data flow, cutting development and bug-fix time by 40%.
   - Built live A/B testing of AI models inside running plants, supporting a 5× increase in clients over 2 years.
   - Led a full cloud provider migration in under 2 months with zero client downtime, funded by ~$250k in AI startup credits.
-  - Automated CI/CD for the app and the models: deployments 70% faster, human error down more than 90%.
+  - Automated CI/CD for the app and the models: deployments from 4+ hours to under 2 hours, human error down more than 90%.
   - *Vue 3 · TypeScript · C# / .NET gRPC · PostgreSQL · Kubernetes · Triton Inference Server · Python*
 - **IoT precision-irrigation platform** *(Full-Stack Engineer, 2018 – 2024)* — Web and mobile apps for 1,300+ agricultural clients, ingesting telemetry from 7,000+ field stations across North America.
   - Co-built a ground-up React Native rebuild of the mobile app and led its core features.
